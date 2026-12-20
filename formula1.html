@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula 1 Efsaneleri | Motorsporları Biyografi Arşivi</title>
+
+    <!-- Ortak Google Fonts Bağlantısı -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Formula 1 Harici Stil Dosyası -->
+    <link rel="stylesheet" href="f1style.css">
+</head>
+<body>
+
+    <!-- Ortak Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">☰</button>
+        <nav id="mainNav" aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="formula1.html" class="active">Formula 1</a></li>
+                <li><a href="motogp.html">MotoGP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seri Başlık ve Telemetri Giriş Alanı -->
+    <section class="series-banner">
+        <div class="f1-hero-inner">
+            <div>
+                <span class="top-tag">MOTORSPORLARININ ZİRVESİ</span>
+                <h1 class="main-title">FORMULA 1 <span>EFSANELERİ</span></h1>
+                <p class="main-desc">
+                    Aerodinamiğin, saf hızın ve milisaniyelerin konuştuğu arenada tarihe adını altın harflerle yazdıran dört ikon.
+                </p>
+                <div class="f1-hero-actions">
+                    <a href="#pilotlar" class="f1-btn f1-btn-primary">Pilotları Keşfet</a>
+                    <a href="#teknik" class="f1-btn f1-btn-outline">Teknik Anatomi</a>
+                </div>
+            </div>
+
+            <aside class="telemetry-panel" aria-label="Formula 1 Teknik Özet">
+                <div class="telemetry-header">
+                    <span>Grand Prix Telemetri Özeti</span>
+                    <span class="live-dot">PREMİER SINIF</span>
+                </div>
+                <div class="telemetry-grid">
+                    <div class="tele-box">
+                        <div class="tele-value">372<small>.5 km/s</small></div>
+                        <div class="tele-label">Resmi Yarış Hız Rekoru</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">5<small>+ G</small></div>
+                        <div class="tele-label">Viraj Yanal Kuvveti</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">1.6<small>L V6</small></div>
+                        <div class="tele-label">Turbo Hibrit Motor</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">1000<small>+ HP</small></div>
+                        <div class="tele-label">Toplam Güç Çıkışı</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- 4 F1 Pilotunun Tam Ekran Zig-Zag Vitrini -->
+    <main class="categories-section" id="pilotlar">
+        <div class="f1-section-head">
+            <div>
+                <p class="f1-section-kicker">Biyografi Arşivi</p>
+                <h2 class="f1-section-title">F1 PİLOT VİTRİNİ</h2>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Takım Filtresi">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="mercedes">Mercedes</button>
+                <button class="filter-btn" data-filter="redbull">Red Bull</button>
+                <button class="filter-btn" data-filter="ferrari">Ferrari</button>
+            </div>
+        </div>
+
+        <div class="zigzag-list">
+
+            <!-- 1. Lewis Hamilton (Sol: Görsel/Video, Sağ: İçerik) -->
+            <article class="zigzag-row pilot-row" data-teams="mercedes ferrari">
+                <div class="zigzag-media">
+                  <img src="fotograflar/hamilton.jpg" alt="Lewis Hamilton" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <div class="pilot-header">
+                        <span class="pilot-number">#44</span>
+                        <span class="card-badge">7x DÜNYA ŞAMPİYONU</span>
+                    </div>
+                    <h3>LEWIS HAMILTON</h3>
+                    <p class="pilot-team">Vodafone McLaren F1 / Mercedes-AMG Petronas F1 / Scuderia Ferrari</p>
+                    <p class="pilot-summary">
+                        100'ü aşkın pol pozisyonu ve yarış zaferiyle Formula 1 istatistik kitaplarını baştan yazan modern çağın en dominant ismi.
+                    </p>
+                    <div class="pilot-card-actions">
+                        <a href="hamilton.html" class="cta-btn">BİYOGRAFİ →</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. Max Verstappen (Ters Düzen — Sol: İçerik, Sağ: Görsel/Video) -->
+            <article class="zigzag-row zigzag-reverse pilot-row" data-teams="redbull">
+                <div class="zigzag-media">
+                    <img src="fotograflar/verstappen.jpg" alt="Max Verstappen" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <div class="pilot-header">
+                        <span class="pilot-number">#3</span>
+                        <span class="card-badge">4x DÜNYA ŞAMPİYONU</span>
+                    </div>
+                    <h3>MAX VERSTAPPEN</h3>
+                    <p class="pilot-team">Scuderia Toro Rosso / Oracle Red Bull Racing</p>
+                    <p class="pilot-summary">
+                        Tavizsiz sürüş stili, yağmur altındaki kusursuz hakimiyeti ve kırılması güç galibiyet serileriyle pistlerin korkulu rüyası.
+                    </p>
+                    <div class="pilot-card-actions">
+                        <a href="verstappen.html" class="cta-btn">BİYOGRAFİ →</a>
+
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. Sebastian Vettel (Sol: Görsel/Video, Sağ: İçerik) -->
+            <article class="zigzag-row pilot-row" data-teams="redbull ferrari">
+                <div class="zigzag-media">
+                    <img src="fotograflar/vettel.jpg" alt="Sebastian Vettel" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <div class="pilot-header">
+                        <span class="pilot-number">#5</span>
+                        <span class="card-badge">4x DÜNYA ŞAMPİYONU</span>
+                    </div>
+                    <h3>SEBASTIAN VETTEL</h3>
+                    <p class="pilot-team">Scuderia Toro Rosso / Red Bull Racing / Scuderia Ferrari / Aston Martin</p>
+                    <p class="pilot-summary">
+                        5 Dünya şampiyonunun olduğu Formula 1 grid'inde üst üste 4 kez dünya şampiyonu olmuş Alman efsane.
+                    </p>
+                    <div class="pilot-card-actions">
+                        <a href="vettel.html" class="cta-btn">BİYOGRAFİ →</a>
+                    </div>
+                </div>
+            </article>
+    </main>
+
+    <!-- Teknik Anatomi Bölümü (3 Geniş Zig-Zag Lansman Şeridi) -->
+    <section class="categories-section teknik-section" id="teknik">
+        <div class="f1-section-head">
+            <div>
+                <p class="f1-section-kicker">Mühendislik Harikası</p>
+                <h2 class="f1-section-title">FORMULA 1 TEKNİK ANATOMİSİ</h2>
+            </div>
+            <p class="f1-section-sub">
+                Modern Formula 1 mühendisliğinin üç temel direği: güç ünitesi, aktif aerodinamik ve hayatta kalma mimarisi.
+            </p>
+        </div>
+
+        <div class="zigzag-list">
+
+            <!-- 01 • Güç Ünitesi (Sol: İçerik, Sağ: Medya) -->
+            <article class="zigzag-row zigzag-reverse">
+                <div class="zigzag-media">
+                <img src="fotograflar/motor.jpg" alt="V6 Hybrid Motor" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <span class="tech-tag">01 • GÜÇ ÜNİTESİ</span>
+                    <h3>1.6L V6 TURBO HİBRİT</h3>
+                    <p class="pilot-summary">
+                        İçten yanmalı motor ile MGU-K ve MGU-H enerji geri kazanım üniteleri birleşerek %50'nin üzerinde termal verimlilikle 1000 beygirin üzerinde güç üretir.
+                    </p>
+                    <a href="guc-unitesi.html" class="cta-btn">İNCELE →</a>
+                </div>
+            </article>
+
+            <!-- 02 • Aerodinamik (Ters Düzen — Sol: Medya, Sağ: İçerik) -->
+            <article class="zigzag-row">
+                <div class="zigzag-media">
+                <img src="fotograflar/aerodinami.jpg" alt="Aerodinami" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <span class="tech-tag">02 • AERODİNAMİK</span>
+                    <h3>YER ETKİSİ &amp; DRS</h3>
+                    <p class="pilot-summary">
+                        Taban altındaki Venturi tünelleri aracı yüksek hızda asfalta vakumlarken, arka kanattaki DRS sistemi düzlüklerde hava direncini düşürerek geçiş avantajı sağlar.
+                    </p>
+                    <a href="aerodinamik.html" class="cta-btn">İNCELE →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="formula1.html">Formula 1</a>
+                <a href="motogp.html">MotoGP</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Pilot Hızlı Bakış Modalı -->
+    <div class="modal-backdrop" id="pilotModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <button class="modal-close" id="modalClose" aria-label="Pencereyi Kapat">&times;</button>
+            <span class="modal-badge" id="modalBadge"></span>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <p class="modal-text" id="modalText"></p>
+            <ul class="modal-facts" id="modalFacts"></ul>
+        </div>
+    </div>
+
+    <script>
+        // Mobil Menü
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        menuToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('open');
+        });
+
+        // Takım Filtreleme
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const pilotRows = document.querySelectorAll('.pilot-row');
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                pilotRows.forEach((row) => {
+                    const teams = row.dataset.teams || '';
+                    if (filter === 'all' || teams.includes(filter)) {
+                        row.style.display = 'grid';
+                    } else {
+                        row.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Pilot Hızlı Bakış Verileri
+        const pilotDetails = {
+            hamilton: {
+                badge: '#44 • 7x DÜNYA ŞAMPİYONU',
+                title: 'Lewis Hamilton',
+                text: '100\'ü aşkın pol pozisyonu ve yarış zaferiyle Formula 1 istatistik kitaplarını baştan yazan modern çağın en dominant ismi. Detaylı kariyer hikayesi için Biyografi sayfasına geçebilirsin.',
+                facts: [
+                    '<strong>Takımlar:</strong> Vodafone McLaren F1 / Mercedes-AMG Petronas F1 / Scuderia Ferrari',
+                    '<strong>Öne Çıkan Başarı:</strong> 7 Dünya Şampiyonluğu (2008, 2014, 2015, 2017, 2018, 2019, 2020)',
+                    '<strong>Biyografi Sayfası:</strong> <a href="hamilton.html" class="modal-bio-link">hamilton.html sayfasını aç →</a>'
+                ]
+            },
+            verstappen: {
+                badge: '#3 • 4x DÜNYA ŞAMPİYONU',
+                title: 'Max Verstappen',
+                text: 'Tavizsiz sürüş stili, yağmur altındaki kusursuz hakimiyeti ve kırılması güç galibiyet serileriyle pistlerin korkulu rüyası.',
+                facts: [
+                    '<strong>Takımlar:</strong> Scuderia Toro Rosso / Oracle Red Bull Racing',
+                    '<strong>Öne Çıkan Başarı:</strong> 4 Dünya Şampiyonluğu (2021, 2022, 2023, 2024)',
+                    '<strong>Biyografi Sayfası:</strong> <a href="verstappen.html" class="modal-bio-link">verstappen.html sayfasını aç →</a>'
+                ]
+            },
+            vettel: {
+                badge: '#5 • 4x DÜNYA ŞAMPİYONU',
+                title: 'Sebastian Vettel',
+                text: 'Üst üste 4 kez dünya şampiyonu olmuş Alman efsane. Red Bull RB9 dönemi ve kariyer dönüm noktalarını kendi biyografi sayfasında inceleyebilirsin.',
+                facts: [
+                    '<strong>Takımlar:</strong> Scuderia Toro Rosso / Red Bull Racing / Scuderia Ferrari / Aston Martin',
+                    '<strong>Öne Çıkan Başarı:</strong> 2010–2013 Üst Üste 4 Dünya Şampiyonluğu',
+                    '<strong>Biyografi Sayfası:</strong> <a href="vettel.html" class="modal-bio-link">vettel.html sayfasını aç →</a>'
+                ]
+            },
+            antonelli: {
+                badge: '#12 • EN GENÇ ŞAMPİYON',
+                title: 'Kimi Antonelli',
+                text: 'Genç yaşında çıktığı Formula 1\'de yeni dönemin zirvesine yerleşen İtalyan yıldız.',
+                facts: [
+                    '<strong>Takım:</strong> Mercedes-AMG Petronas F1',
+                    '<strong>Numara:</strong> #12',
+                    '<strong>Biyografi Sayfası:</strong> <a href="antonelli.html" class="modal-bio-link">antonelli.html sayfasını aç →</a>'
+                ]
+            }
+        };
+
+        const modal = document.getElementById('pilotModal');
+        const modalClose = document.getElementById('modalClose');
+        const modalBadge = document.getElementById('modalBadge');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalText = document.getElementById('modalText');
+        const modalFacts = document.getElementById('modalFacts');
+
+        document.querySelectorAll('[data-open-pilot]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const key = btn.dataset.openPilot;
+                const data = pilotDetails[key];
+                if (!data) return;
+
+                modalBadge.textContent = data.badge;
+                modalTitle.textContent = data.title;
+                modalText.textContent = data.text;
+                modalFacts.innerHTML = data.facts.map((fact) => `<li>${fact}</li>`).join('');
+                modal.classList.add('open');
+            });
+        });
+
+        function closeModal() {
+            modal.classList.remove('open');
+        }
+
+        modalClose.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('open')) {
+                closeModal();
+            }
+        });
+    </script>
+
+</body>
+</html>

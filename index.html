@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE PADDOCK | Motorsporları Biyografi Arşivi</title>
+
+    <!-- Ortak Google Fonts Bağlantısı -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Formula 1 & MotoGP ile birebir aynı tasarım -->
+    <link rel="stylesheet" href="f1style.css">
+</head>
+<body>
+
+    <!-- Ortak Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">☰</button>
+        <nav id="mainNav" aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                <li><a href="formula1.html">Formula 1</a></li>
+                <li><a href="motogp.html">MotoGP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seri Başlık ve Telemetri Giriş Alanı -->
+    <section class="series-banner">
+        <div class="f1-hero-inner">
+            <div>
+                <span class="top-tag">MOTORSPORLARI TARİHİ &amp; BİYOGRAFİ</span>
+                <h1 class="main-title">PİSTLERİN ÖLÜMSÜZ <span>EFSANELERİ</span></h1>
+                <p class="main-desc">
+                    Şampiyonluk hikayeleri, ikonik yarış anları ve tarihe damga vuran makinelerin safkan motor sesleri tek bir arşivde.
+                </p>
+                <div class="f1-hero-actions">
+                    <a href="#seriler" class="f1-btn f1-btn-primary">Serileri Keşfet</a>
+                </div>
+            </div>
+
+            <aside class="telemetry-panel" aria-label="Arşiv Özeti">
+                <div class="telemetry-header">
+                    <span>The Paddock Arşiv Özeti</span>
+                    <span class="live-dot">PREMİER SERİLER</span>
+                </div>
+                <div class="telemetry-grid">
+                    <div class="tele-box">
+                        <div class="tele-value">2</div>
+                        <div class="tele-label">Ana Yarış Serisi</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">6</div>
+                        <div class="tele-label">Efsane Pilot</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">4</div>
+                        <div class="tele-label">Teknik İnceleme</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">100%</div>
+                        <div class="tele-label">Safkan Motor Sesi</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Kategori / Seri Seçim Bölümü (Zig-Zag Vitrin) -->
+    <main id="seriler" class="categories-section teknik-section">
+        <div class="f1-section-head">
+            <div>
+                <p class="f1-section-kicker">Arşiv Kategorileri</p>
+                <h2 class="f1-section-title">YARIŞ DİSİPLİNİNİ SEÇ</h2>
+            </div>
+            <p class="f1-section-sub">
+                Pilotların hayat hikayelerini incelemek, teknik anatomiyi keşfetmek ve araçların sesini dinlemek için bir kategoriye gir.
+            </p>
+        </div>
+
+        <div class="zigzag-list">
+            <!-- 01 • Formula 1 -->
+            <article class="zigzag-row zigzag-reverse">
+                <div class="zigzag-media">
+                    <img src="fotograflar/verstappen.jpg" alt="Formula 1" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <span class="tech-tag">01 • 3 EFSANE PİLOT</span>
+                    <h3>FORMULA 1</h3>
+                    <p class="pilot-summary">
+                        Lewis Hamilton, Max Verstappen ve Sebastian Vettel'in zirve yolculuğu, teknik anatomi ve ikonik motor sesleri.
+                    </p>
+                    <a href="formula1.html" class="cta-btn">PİLOTLARI İNCELE →</a>
+                </div>
+            </article>
+
+            <!-- 02 • MotoGP -->
+            <article class="zigzag-row">
+                <div class="zigzag-media">
+                    <img src="fotograflar/marc.jpg" alt="MotoGP" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <span class="tech-tag">02 • 3 EFSANE PİLOT</span>
+                    <h3>MOTOGP</h3>
+                    <p class="pilot-summary">
+                        Marc Márquez, Francesco "Pecco" Bagnaia ve Toprak Razgatlıoğlu'nun pistlere kazınan unutulmaz hikayeleri ve prototip motosikletler.
+                    </p>
+                    <a href="motogp.html" class="cta-btn">PİLOTLARI İNCELE →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="formula1.html">Formula 1</a>
+                <a href="motogp.html">MotoGP</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobil Menü
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        if (menuToggle && mainNav) {
+            menuToggle.addEventListener('click', () => {
+                mainNav.classList.toggle('open');
+            });
+        }
+    </script>
+
+</body>
+</html>

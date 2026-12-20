@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lewis Hamilton • Motorsporları Biyografi Arşivi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Sadece Hamilton'a özel CSS dosyası -->
+    <link rel="stylesheet" href="hamilton.css">
+</head>
+<body>
+
+    <!-- Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
+        <nav aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="formula1.html" class="active">Formula 1</a></li>
+                <li><a href="motogp.html">MotoGP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sinematik Video Giriş Bölümü -->
+    <section class="hero-video-section">
+        <video autoplay muted loop playsinline preload="auto" class="bg-video">
+            <source src="hamilton.mp4.mp4" type="video/mp4">
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="pilot-hero-name">LEWIS <span>HAMILTON</span></h1>
+            <span class="goat-badge">THE GOAT • 7X WORLD CHAMPION • #44</span>
+            <p class="pilot-hero-sub">HAMMERTİME • MERCEDES & MCLAREN EFSANESİ</p>
+            <a href="#biyografi" class="scroll-btn">HİKAYEYİ KEŞFET ↓</a>
+        </div>
+    </section>
+
+    <!-- Biyografi ve Motor Sesi Bölümü (Vettel ile Birebir Yan Yana Düzen) -->
+    <main id="biyografi" class="bio-container">
+        <!-- Sol Sütun: Biyografi + İstatistikler -->
+        <article class="bio-card">
+            <h2>Tarihi Yeniden Yazan <span class="text-gold">Şampiyon</span></h2>
+            <p>
+                Stevenage'dan çıkıp Formula 1 tarihinin en çok yarış kazanan, en çok pole pozisyonu alan ve 7 dünya şampiyonluğu ile zirveye ortak olan Lewis Hamilton, 2007'deki çaylak sezonundan itibaren spora damgasını vurdu. 2008 Brezilya GP'sinin son virajında kazandığı dramatik ilk şampiyonluk, efsanenin yalnızca başlangıcıydı.
+            </p>
+            <p>
+                2014'te başlayan hibrit motor çağında Mercedes-AMG Petronas ile 6 dünya şampiyonluğu daha kazanarak kırılması güç rekorlara imza atan Hamilton; yağmur altındaki kusursuz sürüşü, tek turdaki hızı ve 2020 Türkiye GP'sinde yedinci tacını taktığı unutulmaz performansıyla modern Formula 1'in tartışmasız sembollerinden biri haline geldi.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number text-gold">7</span>
+                    <span class="stat-label">DÜNYA ŞAMPİYONLUĞU</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">105</span>
+                    <span class="stat-label">YARIŞ GALİBİYETİ</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">104</span>
+                    <span class="stat-label">POLE POZİSYONU</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Sağ Sütun: Motor Sesi Kutusu -->
+        <aside class="engine-box">
+            <h3>Makinenin Kalbini Dinle</h3>
+
+            <!-- 1. Motor: McLaren Mercedes V8 -->
+            <div>
+                <p class="engine-spec">McLaren MP4-23 • Mercedes-Benz 2.4L V8</p>
+                <audio id="mclarenAudio" preload="none" src="sesler/F1 Lewis Hamilton Onboard Lap Indianapolis 2007.mp3"></audio>
+                <button class="rev-btn" data-audio="mclarenAudio">🔊 MCLAREN MERCEDES V8 ÇALIŞTIR</button>
+            </div>
+
+            <!-- 2. Motor: Mercedes-AMG F1 W11 (olduğu gibi) -->
+            <div class="engine-item">
+                <p class="engine-spec">Mercedes-AMG F1 W11 • 1.6L V6 Turbo Hybrid </p>
+                <audio id="engineAudio" preload="none" src="sesler/Lewis Hamiltons Pole Lap _ 2020 Belgian Grand Prix _ Pirelli.mp3"></audio>
+                <button id="revButton" class="rev-btn" data-audio="engineAudio">🔊 W11 MOTORUNU ÇALIŞTIR</button>
+            </div>
+
+            <!-- 3. Motor: Ferrari V6 Hybrid -->
+            <div class="engine-item">
+                <p class="engine-spec">Scuderia Ferrari • 1.6L V6 Turbo Hybrid</p>
+                <audio id="ferrariAudio" preload="none" src="sesler/Lewis Hamiltons Pole Lap _ 2026 Mexico City Grand Prix _ Pirelli.mp3"></audio>
+                <button class="rev-btn" data-audio="ferrariAudio">🔊 FERRARI V6 HYBRID ÇALIŞTIR</button>
+            </div>
+        </aside>
+    </main>
+    <!-- Unutulmaz Yarışlar & Video Şeritleri (Zig-Zag) -->
+    <section class="milestones-section">
+        <div class="zigzag-list">
+
+            <!-- 1. Şerit: Solda İçerik, Sağda Video -->
+            <article class="zigzag-row">
+                <div class="zigzag-content">
+                    <span class="milestone-year">2008 • BREZİLYA GP (INTERLAGOS)</span>
+                    <h3>"Is That Glock?!"</h3>
+                    <p>Yağmur altında son turun son virajında Timo Glock'u geçerek 5. sırayı aldı ve Felipe Massa'nın önünde 1 puan farkla ilk Dünya Şampiyonluğunu kazandı.</p>
+                </div>
+                <div class="zigzag-media">
+                    <video controls controlsList="nofullscreen nodownload" disablePictureInPicture preload="metadata" class="story-video">
+                        <source src="hamiltonbrezilya.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </article>
+
+            <!-- 2. Şerit: Ters Düzen — Solda Video, Sağda İçerik -->
+            <article class="zigzag-row zigzag-reverse">
+                <div class="zigzag-content">
+                    <span class="milestone-year">2020 • TÜRKİYE GP (İSTANBUL PARK)</span>
+                    <h3>Islak Zeminde 7. Taç</h3>
+                    <p>6. sıradan başladığı kaygan İstanbul Park pistinde aşınmış geçiş lastiklerini sonuna kadar koruyarak yarışı kazandı ve Michael Schumacher'in 7 şampiyonluk rekorunu egale etti.</p>
+                </div>
+                <div class="zigzag-media">
+                    <video controls controlsList="nofullscreen nodownload" disablePictureInPicture preload="metadata" class="story-video">
+                        <source src="hamiltonturkiye.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </article>
+
+            <!-- 3. Şerit: Solda İçerik, Sağda Video -->
+            <article class="zigzag-row">
+                <div class="zigzag-content">
+                    <span class="milestone-year">2021 • ABU DHABI GP</span>
+                    <h3>BÜYÜK SON</h3>
+                    <p>Max Verstappenle sezonun son yarışı olan Abu Dhabi GP'de son turda 8.şampiyonluğu kaybetmiştir</p>
+                </div>
+                <div class="zigzag-media">
+                    <video controls controlsList="nofullscreen nodownload" disablePictureInPicture preload="metadata" class="story-video">
+                        <source src="hamiltonabudhabi2021.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <div style="text-align: center; margin: 40px 0 24px;">
+        <a href="formula1.html" class="back-link">← Formula 1 Pilotlarına Dön</a>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="formula1.html">Formula 1</a>
+                <a href="motogp.html">MotoGP</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const bgVideo = document.querySelector('.bg-video');
+        if (bgVideo) {
+            bgVideo.loop = true;
+
+            bgVideo.addEventListener('ended', () => {
+                bgVideo.currentTime = 0;
+                bgVideo.play();
+            });
+
+            bgVideo.addEventListener('timeupdate', () => {
+                if (bgVideo.duration && (bgVideo.duration - bgVideo.currentTime <= 0.15)) {
+                    bgVideo.currentTime = 0;
+                    bgVideo.play();
+                }
+            });
+        }
+
+        // 3 Motor Sesi Kontrolü (aynı anda sadece biri çalar)
+        const revButtons = document.querySelectorAll('.rev-btn');
+
+        revButtons.forEach((btn) => {
+            const audio = document.getElementById(btn.dataset.audio);
+            const defaultText = btn.textContent;
+
+            btn.addEventListener('click', () => {
+                revButtons.forEach((otherBtn) => {
+                    if (otherBtn !== btn) {
+                        const otherAudio = document.getElementById(otherBtn.dataset.audio);
+                        otherAudio.pause();
+                        otherBtn.textContent = otherBtn.dataset.defaultText || otherBtn.textContent;
+                        otherBtn.classList.remove('playing');
+                    }
+                });
+
+                btn.dataset.defaultText = defaultText;
+
+                if (audio.paused) {
+                    audio.currentTime = 0;
+                    audio.play();
+                    btn.textContent = "⏸ SESİ DURDUR";
+                    btn.classList.add("playing");
+                } else {
+                    audio.pause();
+                    btn.textContent = defaultText;
+                    btn.classList.remove("playing");
+                }
+            });
+
+            audio.addEventListener('ended', () => {
+                btn.textContent = defaultText;
+                btn.classList.remove("playing");
+            });
+        });
+    </script>
+    <<script>
+    const sesAyarlari = {
+        mclarenAudio: 0.40, // McLaren MP4-22 V8 
+        engineAudio: 0.45,  // Mercedes-AMG F1 W11 
+        ferrariAudio: 0.45,  // Ferrari V6 Hybrid 
+    };
+
+    Object.entries(sesAyarlari).forEach(([id, seviye]) => {
+        const ses = document.getElementById(id);
+        if (ses) {
+            ses.volume = seviye;
+            ses.addEventListener('play', function() {
+                this.volume = seviye;
+            });
+        }
+    });
+</script>
+
+</body>
+</html>

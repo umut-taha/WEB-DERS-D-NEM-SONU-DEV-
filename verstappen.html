@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Max Verstappen • Motorsporları Biyografi Arşivi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Max Verstappen'e özel CSS dosyası -->
+    <link rel="stylesheet" href="verstappen.css">
+</head>
+<body>
+
+    <!-- Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
+        <nav aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="formula1.html" class="active">Formula 1</a></li>
+                <li><a href="motogp.html">MotoGP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sinematik Video Giriş Bölümü -->
+    <section class="hero-video-section">
+        <video autoplay muted loop playsinline preload="auto" class="bg-video">
+            <source src="maxDonut.mp4" type="video/mp4">
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="pilot-hero-name">MAX <span>VERSTAPPEN</span></h1>
+            <span class="orange-badge">4x Dünya Şampiyonu • #3</span>
+            <p class="pilot-hero-sub">Uçan Hollandalı • ORACLE RED BULL RACING EFSANESİ</p>
+            <a href="#biyografi" class="scroll-btn">Kariyeri KEŞFET ↓</a>
+        </div>
+    </section>
+
+    <!-- Biyografi ve Motor Sesi Bölümü -->
+    <main id="biyografi" class="bio-container">
+        <article class="bio-card">
+            <h2>Tavizsiz Hız ve <span class="text-orange">Dominasyon</span></h2>
+            <p>
+                Henüz 17 yaşında Formula 1 tarihinin en genç yarış pilotu olarak piste çıkan Max Verstappen, 2016 İspanya GP'sinde Red Bull Racing ile çıktığı ilk yarışta zafer kazanarak olağanüstü yeteneğini tüm dünyaya kanıtladı. Yağmur altındaki olağanüstü araç hakimiyeti ve agresif geçişleriyle modern F1'in yönünü değiştirmiş bir dominasyonun bitirip kendi dominasyonunu başlatmıştır.
+            </p>
+            <p>
+                2021 Abu Dhabi'de Hamilton ile nefes kesen kapışmanın sonucunda ilk şampiyonluğunun ilan etmiştir. 2022, 2023 ve 2024 sezonlarında üst üste dört dünya şampiyonluğu kazanan Hollandalı yıldız; 2023'te tek sezonda aldığı 19 yarış galibiyeti ve art arda 10 zaferlik dominasyonuyla kırılması zor rekorlara imza attı.
+            </p>
+            <p>2023 sezonu kendi kariyerinin en başarlı sezonudur. 2023 sezonunda 24 yarışın 19'unu kazanmış ve schumacher'in tek sezonda en çok yarış galibiyeti, tek sezonda en çok podyum, tek takımla en çok yarış galibiyeti rekorlarını egale etmiştir </p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">DÜNYA ŞAMPİYONLUĞU</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">2021–24</span>
+                    <span class="stat-label">ÜST ÜSTE ŞAMPİYONLUK</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">#3</span>
+                    <span class="stat-label">YARIŞ NUMARASI</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Sağ Sütun: Motor Sesi Kutusu -->
+        <aside class="engine-box">
+            <h3>Makinenin Kalbini Dinle</h3>
+            <p class="engine-spec">Red Bull RB19 • Honda RBPTH001 1.6L V6 Turbo Hybrid</p>
+
+            <audio id="engineAudio" preload="none" src="rb19.mp3"></audio>
+            <button id="revButton" class="rev-btn">🔊 RB19 MOTORUNU ÇALIŞTIR</button>
+        </aside>
+    </main>
+
+    <div style="text-align: center; margin: 40px 0 24px;">
+        <a href="formula1.html" class="back-link">← Formula 1 Pilotlarına Dön</a>
+    </div>
+    <script>
+        const audio = document.getElementById('engineAudio');
+        const btn = document.getElementById('revButton');
+        const defaultText = btn.textContent;
+
+        btn.addEventListener('click', () => {
+            if (audio.paused) {
+                audio.currentTime = 0;
+                audio.play();
+                btn.textContent = "⏸ SESİ DURDUR";
+                btn.classList.add("playing");
+            } else {
+                audio.pause();
+                btn.textContent = defaultText;
+                btn.classList.remove("playing");
+            }
+        });
+
+        audio.addEventListener('ended', () => {
+            btn.textContent = defaultText;
+            btn.classList.remove("playing");
+        });
+    </script>
+<!-- Unutulmaz Anlar (Zig-Zag Düzen) -->
+<section class="section moments-section">
+    <div class="section-head">
+        <p class="section-kicker">Kariyer Dönüm Noktaları</p>
+        <h2 class="section-title">UNUTULMAZ ANLAR</h2>
+    </div>
+
+    <div class="zigzag-list">
+        <!-- 1. Şerit -->
+        <article class="zigzag-row">
+            <div class="zigzag-content">
+                <span class="moment-tag">2016 • İSPANYA GP (BARCELONA)</span>
+                <h3>EN GENÇ F1 GALİBİ</h3>
+                <p>Red Bull Racing ile çıktığı ilk yarışta, henüz 18 yaşındayken Ferrari pilotlarını son turlara kadar arkasında tutarak Formula 1 tarihinin en genç yarış galibi oldu.</p>
+            </div>
+            <div class="zigzag-media">
+                <video controls preload="metadata" poster="fotoğraflar/verstappen-ispanya.jpg">
+                    <source src="maxilkzafer.mp4" type="video/mp4">
+                    Tarayıcınız video etiketini desteklemiyor.
+                </video>
+            </div>
+        </article>
+
+        <!-- 2. Şerit (Ters Düzen) -->
+        <article class="zigzag-row zigzag-reverse">
+            <div class="zigzag-content">
+                <span class="moment-tag">2021 • ABU DHABI GP</span>
+                <h3>SON TURDA İLK TAÇ</h3>
+                <p>Lewis Hamilton ile sezon boyu süren başa baş mücadelenin ardından, son turun son sektöründe yaptığı atakla kariyerinin ilk Dünya Şampiyonluğunu ilan etti.</p>
+            </div>
+            <div class="zigzag-media">
+                <video controls preload="metadata" poster="fotoğraflar/verstappen-abudhabi.jpg">
+                    <source src="abudhabi2021.mp4" type="video/mp4">
+                    Tarayıcınız video etiketini desteklemiyor.
+                </video>
+            </div>
+        </article>
+
+        <article class="zigzag-row">
+    <div class="zigzag-content">
+        <span class="moment-tag">2021 • İTALYA GP (MONZA)</span>
+        <h3>ŞAMPİYONLUK YARIŞI</h3>
+        <p>
+            2021 sezonunun en gergin kırılma anlarından biri olan İtalya Grand Prix'sinde, pit çıkışının hemen ardından tekerlek tekerleğe gelen Max Verstappen ve Lewis Hamilton şikan girişinde temas etti. Red Bull'un Mercedes'in üzerine çıktığı ve güvenlik sistemi Halo'nun kritik rol oynadığı kazanın ardından iki şampiyonluk adayı da yarışa veda etti.
+        </p>
+    </div>
+    <div class="zigzag-media">
+        <video controls preload="metadata">
+            <source src="monza2021.mp4" type="video/mp4">
+        </video>
+    </div>
+</article>
+    </div>
+</section>
+<footer>
+        <div class="footer-inner">
+            <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="formula1.html">Formula 1</a>
+                <a href="motogp.html">MotoGP</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

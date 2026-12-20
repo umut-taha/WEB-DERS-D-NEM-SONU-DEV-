@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francesco "Pecco" Bagnaia • Motorsporları Biyografi Arşivi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Francesco Bagnaia'ya özel CSS dosyası -->
+    <link rel="stylesheet" href="pecco.css">
+</head>
+<body>
+
+    <!-- Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
+        <nav aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="formula1.html">Formula 1</a></li>
+                <li><a href="motogp.html" class="active">MotoGP</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Giriş Bölümü -->
+    <section class="hero-section">
+        <video class="hero-bg-video" autoplay muted loop playsinline>
+            <source src="peccoana.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="pilot-badge">2x MOTOGP ŞAMPİYONU • #63</span>
+            <h1 class="pilot-hero-name">FRANCESCO <span>BAGNAIA</span></h1>
+            <p class="pilot-hero-sub">PECCO • DUCATİ LENOVO EFSANESİ</p>
+            <a href="#biyografi" class="scroll-btn">HİKAYEYİ KEŞFET ↓</a>
+        </div>
+    </section>
+
+    <!-- Biyografi ve Motosiklet Bilgisi (Yan Yana Düzen) -->
+    <main id="biyografi" class="bio-container">
+        <article class="bio-card">
+            <h2>Ducati'nin Kırmızı <span class="text-accent">Lideri</span></h2>
+            <p>
+                Torino doğumlu Francesco "Pecco" Bagnaia, Valentino Rossi'nin kurduğu VR46 Sürücü Akademisi'nden yetişen en başarılı pilotlardan biridir. 2018 yılında Moto2 Dünya Şampiyonu olduktan sonra MotoGP'ye yükselen Bagnaia, soğukkanlı yarış yönetimi ve geç frenleme becerisiyle öne çıktı.
+            </p>
+            <p>
+                2022 sezonunda 91 puanlık farkı kapatarak Ducati'ye 15 yıl aradan sonra ilk pilotlar şampiyonluğunu getiren Pecco, 2023 yılında da unvanını koruyarak üst üste iki kez MotoGP Dünya Şampiyonu oldu.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Toplam Şampiyonluk</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">MotoGP Şampiyonluğu</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">#63</span>
+                    <span class="stat-label">İmza Numarası</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Sağ Kutu: Motor Sesi Paneli -->
+        <aside class="engine-box">
+            <h3>Makinenin Kalbini Dinle</h3>
+            <p class="engine-spec">Ducati Desmosedici GP • 1000cc V4 Desmodromik</p>
+
+            <audio id="engineAudio" preload="none" src="sesler/pecco.mp3 "></audio>
+            <button id="revButton" class="rev-btn">🔊 DESMOSEDİCİ'Yİ ÇALIŞTIR</button>
+        </aside>
+    </main>
+    <!-- Unutulmaz Anlar (Zig-Zag Video Düzeni) -->
+<section class="section moments-section">
+    <div class="section-head">
+        <p class="section-kicker">Kariyer Dönüm Noktaları</p>
+        <h2 class="section-title">UNUTULMAZ ANLAR</h2>
+    </div>
+
+    <div class="zigzag-list">
+        <!-- İlk Şampiyonluk -->
+        <article class="zigzag-row">
+            <div class="zigzag-content">
+                <span class="moment-tag">2022 • VALENCIA FİNALİ</span>
+                <h3>91 PUANLIK GERİ DÖNÜŞ & DUCATI İLE İLK ZAFER</h3>
+                <p>Sezon ortasındaki 91 puanlık farkı kapatarak Casey Stoner'dan 15 yıl sonra Ducati'ye MotoGP Dünya Şampiyonluğunu geri getirdi.</p>
+            </div>
+            <div class="zigzag-media">
+                <video controls preload="metadata" poster="fotoğraflar/pecco-2022.jpg">
+                    <source src="pecco2022.mp4" type="video/mp4">
+                    Tarayıcınız video etiketini desteklemiyor.
+                </video>
+            </div>
+        </article>
+
+        <!-- 2.şampiyonluk -->
+        <article class="zigzag-row zigzag-reverse">
+            <div class="zigzag-content">
+                <span class="moment-tag">2023 • ÜST ÜSTE İKİNCİ TAÇ</span>
+                <h3>1 NUMARANIN LANETİNİ KIRDI</h3>
+                <p>Jorge Martín ile son yarışa kadar süren nefes kesen mücadeleyi Valencia'da galibiyetle noktalayarak 1 numarayı başarıyla korudu.</p>
+            </div>
+            <div class="zigzag-media">
+                <video controls preload="metadata" poster="fotoğraflar/pecco-2023.jpg">
+                    <source src="pecco2023.mp4" type="video/mp4">
+                    Tarayıcınız video etiketini desteklemiyor.
+                </video>
+            </div>
+        </article>
+        <!--Katalonya Kazası-->
+        <article class="zigzag-row">
+            <div class="zigzag-content">
+                <span class="moment-tag">2023 • KATALONYA GP</span>
+                <h3>ÖLÜMDEN DÖNÜŞ &amp; İNANILMAZ DİRENÇ</h3>
+                <p>
+                    Barcelona'daki yarışın henüz ilk turunda 2. virajda şiddetli bir highside kazası geçirdi ve arkasından gelen Brad Binder bacağının üzerinden geçti. Ağır bir sakatlık olmadan mucizevi şekilde kurtulan Pecco, sadece bir hafta sonra Misano'da ağrılarına rağmen podyuma çıkarak şampiyonluk mücadelesini bırakmadı.
+                </p>
+            </div>
+            <div class="zigzag-media">
+                <video controls preload="metadata">
+                    <source src="peccokaza.mp4" type="video/mp4">
+                </video>
+            </div>
+        </article>
+    </div>
+</section>
+
+    <div style="text-align: center; margin: 40px 0 24px;">
+        <a href="motogp.html" class="back-link">← MotoGP Pilotlarına Dön</a>
+    </div>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="formula1.html">Formula 1</a>
+                <a href="motogp.html">MotoGP</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const audio = document.getElementById('engineAudio');
+        const btn = document.getElementById('revButton');
+        const defaultText = btn.textContent;
+
+        btn.addEventListener('click', () => {
+            if (audio.paused) {
+                audio.currentTime = 0;
+                audio.play();
+                btn.textContent = "⏸ SESİ DURDUR";
+                btn.classList.add("playing");
+            } else {
+                audio.pause();
+                btn.textContent = defaultText;
+                btn.classList.remove("playing");
+            }
+        });
+
+        audio.addEventListener('ended', () => {
+            btn.textContent = defaultText;
+            btn.classList.remove("playing");
+        });
+    </script>
+
+</body>
+</html>

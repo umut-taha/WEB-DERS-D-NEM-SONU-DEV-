@@ -1,0 +1,252 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MotoGP Dünya Şampiyonası tarihi, efsanevi pilotlar, teknik özellikler ve unutulmaz pistler - PITWALLINE Motorsporları Biyografi Arşivi.">
+    <title>MotoGP | Motorsporları Biyografi Arşivi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="motogp.css">
+</head>
+<body>
+
+    <!-- Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">☰</button>
+        <nav id="mainNav" aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="formula1.html">Formula 1</a></li>
+                <li><a href="motogp.html" class="active">MotoGP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Giriş Bölümü -->
+    <section class="hero-section">
+        <div class="hero-inner">
+            <div>
+                <span class="legend-badge">FIM MOTOGP WORLD CHAMPIONSHIP • 1000CC</span>
+                <h1 class="hero-title">İKİ TEKERİN<br>ZİRVESİ: <span>MOTOGP</span></h1>
+                <p class="hero-desc">
+                    1949'dan bu yana dünyanın en cesur pilotlarını ve en gelişmiş prototip motosikletlerini bir araya getiren MotoGP; 360 km/s üzerindeki düzlük hızları, 64 dereceyi aşan viraj yatış açıları ve son viraja kadar süren kıyasıya düellolarıyla motorsporlarının en saf halidir.
+                </p>
+                <div class="hero-actions">
+                    <a href="#efsaneler" class="btn btn-primary">Efsaneleri Keşfet</a>
+                    <a href="#teknik" class="btn btn-outline">Teknik Anatomi</a>
+                </div>
+            </div>
+
+            <aside class="telemetry-panel" aria-label="MotoGP Teknik Özet">
+                <div class="telemetry-header">
+                    <span>Prototip Telemetri Özeti</span>
+                    <span class="live-dot">PREMİER SINIF</span>
+                </div>
+                <div class="telemetry-grid">
+                    <div class="tele-box">
+                        <div class="tele-value">366<small>.1 km/s</small></div>
+                        <div class="tele-label">Resmi Hız Rekoru</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">~64<small>°</small></div>
+                        <div class="tele-label">Maksimum Yatış Açısı</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">1000<small> cc</small></div>
+                        <div class="tele-label">4 Zamanlı Motor Hacmi</div>
+                    </div>
+                    <div class="tele-box">
+                        <div class="tele-value">157<small> kg</small></div>
+                        <div class="tele-label">Minimum Ağırlık</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- MotoGP Efsaneleri -->
+    <section class="section" id="efsaneler">
+        <div class="section-head">
+            <div>
+                <p class="section-kicker">Biyografi Arşivi</p>
+                <h2 class="section-title">MOTOGP EFSANELERİ</h2>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Takım Filtresi">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="ducati">Ducati</button>
+                <button class="filter-btn" data-filter="yamaha">Yamaha</button>
+                <button class="filter-btn" data-filter="honda">Honda</button>
+            </div>
+        </div>
+
+        <div class="zigzag-list" id="ridersGrid">
+            <!-- 1. Toprak Razgatlıoğlu -->
+            <article class="zigzag-row rider-card" data-teams="yamaha" data-rider="toprak">
+                <div class="zigzag-media">
+                    <img src="fotograflar/toprak.jpg" alt="Toprak Razgatlıoğlu" loading="lazy">
+                   
+                </div>
+                <div class="zigzag-content">
+                    <div class="pilot-header">
+                        <span class="pilot-number">#7</span>
+                        <span class="card-badge">3x WORLDSBK ŞAMPİYONU</span>
+                    </div>
+                    <h3>TOPRAK RAZGATLIOĞLU</h3>
+                    <p class="pilot-team">Türkiye • Prima Pramac Yamaha</p>
+                    <p class="pilot-summary">
+                        3 kez WorldSBK Dünya Şampiyonu olduktan sonra 2026'da Prima Pramac Yamaha ile MotoGP'de tam zamanlı yarışan ilk Türk pilot olarak tarihe geçti.
+                    </p>
+                    <div class="pilot-card-actions">
+                        <a href="toprak.html" class="cta-btn">BİYOGRAFİ →</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. Marc Márquez -->
+            <article class="zigzag-row zigzag-reverse rider-card" data-teams="honda ducati" data-rider="marquez">
+                <div class="zigzag-media">
+                    <img src="fotograflar/marc.jpg" alt="Marc Márquez" loading="lazy">
+                </div>
+                <div class="zigzag-content">
+                    <div class="pilot-header">
+                        <span class="pilot-number">#93</span>
+                        <span class="card-badge">8x MOTOGP ŞAMPİYONU</span>
+                    </div>
+                    <h3>MARC MÁRQUEZ</h3>
+                    <p class="pilot-team">İspanya • Ducati / Honda</p>
+                    <p class="pilot-summary">
+                        2013'te çaylak sezonunda MotoGP şampiyonu olarak tarih yazdı. Sakatlıkların ardından Ducati ile geri dönerek premier sınıfta 8 dünya şampiyonluğuna ulaştı.
+                    </p>
+                    <div class="pilot-card-actions">
+                        <a href="marc.html" class="cta-btn">BİYOGRAFİ →</a>
+                    </div>
+                </div>
+            </article>
+            <!-- 3. Francesco "Pecco" Bagnaia -->
+            <article class="zigzag-row rider-card" data-teams="ducati" data-rider="bagnaia">
+                <div class="zigzag-media">
+                    <img src="fotograflar/pecco.jpg" alt="Francesco Bagnaia" loading="lazy"> 
+                </div>
+                <div class="zigzag-content">
+                    <div class="pilot-header">
+                        <span class="pilot-number">#63</span>
+                        <span class="card-badge">2x MOTOGP ŞAMPİYONU</span>
+                    </div>
+                    <h3>FRANCESCO "PECCO" BAGNAIA</h3>
+                    <p class="pilot-team">İtalya • Ducati Lenovo Team</p>
+                    <p class="pilot-summary">
+                        VR46 Akademisi çıkışlı olan Bagnaia, 2022 ve 2023 sezonlarında Ducati fabrika takımıyla art arda iki MotoGP dünya şampiyonluğu kazanarak İtalyan markayı zirveye taşıdı.
+                    </p>
+                    <div class="pilot-card-actions">
+                        <a href="pecco.html" class="cta-btn">BİYOGRAFİ →</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Teknik Anatomi -->
+    <div class="section-alt" id="teknik">
+        <section class="section">
+            <div class="section-head">
+                <div>
+                    <p class="section-kicker">Mühendislik Harikası</p>
+                    <h2 class="section-title">PROTOTİP ANATOMİSİ</h2>
+                </div>
+                <p class="section-sub">
+                    MotoGP motosikletleri sokak motorlarından tamamen farklı, yalnızca yarış pisti için üretilen yüksek teknoloji prototiplerdir.
+                </p>
+            </div>
+
+            <div class="zigzag-list">
+                <article class="zigzag-row">
+                    <div class="zigzag-media">
+                        <img src="fotograflar/motogpmotor.jpg" alt="MotoGP V4 ve Sıralı 4 Motorlar" loading="lazy">
+                    </div>
+                    <div class="zigzag-content">
+                        <div class="pilot-header">
+                            <span class="pilot-number">01</span>
+                            <span class="card-badge">GÜÇ ÜNİTESİ</span>
+                        </div>
+                        <h3>V4 &amp; SIRALI 4 MOTORLAR</h3>
+                        <p class="pilot-summary">
+                            1000cc kapasiteli, 18.000 devrin üzerine çıkabilen motorlar 290 beygirin üzerinde güç üretir. Pnömatik supaplar ve dikişsiz (seamless) şanzıman kesintisiz hızlanma sağlar.
+                        </p>
+                        <div class="pilot-card-actions">
+                            <a href="motogp-motor.html" class="cta-btn">İNCELE →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="zigzag-row zigzag-reverse">
+                    <div class="zigzag-media">
+                        <img src="fotograflar/motogpAero.jpg" alt="MotoGP Aerodinamik Kanatçıklar" loading="lazy">
+                    </div>
+                    <div class="zigzag-content">
+                        <div class="pilot-header">
+                            <span class="pilot-number">02</span>
+                            <span class="card-badge">AERODİNAMİK</span>
+                        </div>
+                        <h3>KANATÇIKLAR &amp; YERE BASMA</h3>
+                        <p class="pilot-summary">
+                            Ön karenaj ve kuyruk bölümündeki karbon kanatçıklar, yüksek hızda ön tekerin havalanmasını (wheelie) önler ve viraj girişlerinde ekstra tutuş üretir.
+                        </p>
+                        <div class="pilot-card-actions">
+                            <a href="motogp-aero.html" class="cta-btn">İNCELE →</a>
+                        </div>
+                    </div>
+                </article>
+
+              
+            </div>
+        </section>
+    </div>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="formula1.html">Formula 1</a>
+                <a href="motogp.html">MotoGP</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobil Menü
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        menuToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('open');
+        });
+
+        // Takım Filtreleme
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const riderCards = document.querySelectorAll('.rider-card');
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                riderCards.forEach((card) => {
+                    const teams = card.dataset.teams || '';
+                    if (filter === 'all' || teams.includes(filter)) {
+                        card.style.display = '';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marc Márquez • Motorsporları Biyografi Arşivi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Marc Márquez'e özel CSS dosyası -->
+    <link rel="stylesheet" href="marc.css">
+</head>
+<body>
+
+    <!-- Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
+        <nav aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="formula1.html">Formula 1</a></li>
+                <li><a href="motogp.html" class="active">MotoGP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Giriş Bölümü (Arka Plan Videolu) -->
+    <section class="hero-section">
+        <video class="hero-bg-video" autoplay muted loop playsinline>
+            <source src="marckutlama.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="pilot-badge">8x MOTOGP ŞAMPİYONU • #93</span>
+            <h1 class="pilot-hero-name">MARC <span>MÁRQUEZ</span></h1>
+            <p class="pilot-hero-sub">THE ANT OF CERVERA • HONDA &amp; DUCATI EFSANESİ</p>
+            <a href="#biyografi" class="scroll-btn">HİKAYEYİ KEŞFET ↓</a>
+        </div>
+    </section>
+
+    <!-- Biyografi ve Motosiklet Bilgisi (Yan Yana Düzen) -->
+    <main id="biyografi" class="bio-container">
+        <article class="bio-card">
+            <h2>Limitleri Zorlayan <span class="text-accent">Cesaret</span></h2>
+            <p>
+                Cervera'dan çıkıp motosiklet dünyasının en agresif ve korkusuz sürücülerinden biri haline gelen Marc Márquez, 2013 yılında MotoGP'ye adım attığı ilk sezonda dünya şampiyonu olarak tarihe geçti. Virajlarda dirseğini asfalta değdirerek yaptığı ekstrem yatış açıları ve düşmek üzere olan ön tekeri kurtarmasıyla MotoGP sürüş tekniğini yeniden tanımladı.
+            </p>
+            <p>
+                Repsol Honda ile 2013–2019 arasında 6 premier sınıf şampiyonluğu kazanan İspanyol yıldız, 2020'deki ağır kol sakatlığı ve uzun iyileşme sürecinin ardından pes etmeyip Ducati ile zirveye geri döndü. Premier sınıftaki şampiyonluk sayısını 8'e çıkararak tüm zamanların efsaneleriyle aynı basamağa yerleşti.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Toplam Şampiyonluk</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">MotoGP Tacı</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">2013</span>
+                    <span class="stat-label">Çaylak Şampiyonluğu</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Sağ Kutu: Motor Sesi Paneli -->
+        <aside class="engine-box">
+            <h3>Makinenin Kalbini Dinle</h3>
+
+            <!-- 1. Motor: Honda RC213V -->
+            <div>
+                <p class="engine-spec">Repsol Honda RC213V • 1000cc V4</p>
+                <audio id="hondaAudio" preload="none" src="sesler/marcmotorsesi.mp3"></audio>
+                <button class="rev-btn" data-audio="hondaAudio">🔊 HONDA RC213V MOTORUNU ÇALIŞTIR</button>
+            </div>
+
+            <!-- 2. Motor: Ducati Desmosedici GP -->
+            <div class="engine-item">
+                <p class="engine-spec">Ducati Desmosedici GP • 1000cc V4</p>
+                <audio id="ducatiAudio" preload="none" src="sesler/pecco.mp3"></audio>
+                <button class="rev-btn" data-audio="ducatiAudio">🔊 DESMOSEDİCİ'Yİ ÇALIŞTIR</button>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Unutulmaz Anlar (Zig-Zag Video Düzeni) -->
+    <section class="section moments-section">
+        <div class="section-head">
+            <p class="section-kicker">Kariyer Dönüm Noktaları</p>
+            <h2 class="section-title">UNUTULMAZ ANLAR</h2>
+        </div>
+
+        <div class="zigzag-list">
+            <!-- 1. Şerit -->
+            <article class="zigzag-row">
+                <div class="zigzag-content">
+                    <span class="moment-tag">2013 • ÇAYLAK SEZONU</span>
+                    <h3>EN GENÇ MOTOGP ŞAMPİYONU</h3>
+                    <p>MotoGP'deki ilk sezonunda Repsol Honda ile şampiyon olarak tarihin en genç premier sınıf dünya şampiyonu unvanını aldı.</p>
+                </div>
+                <div class="zigzag-media">
+                    <video controls preload="metadata">
+                        <source src="marc2013.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </article>
+
+            <!-- 2. Şerit (Ters Düzen) -->
+            <article class="zigzag-row zigzag-reverse">
+                <div class="zigzag-content">
+                    <span class="moment-tag">2019 • MUTLAK DOMİNASYON</span>
+                    <h3>420 PUANLIK REKOR</h3>
+                    <p>19 yarışın 18'ini ilk iki sırada bitirip 12 galibiyetle premier sınıf tarihinin en dominant sezonlarından birine imza attı.</p>
+                </div>
+                <div class="zigzag-media">
+                    <video controls preload="metadata">
+                        <source src="marc2019.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </article>
+
+            <!-- 3. Şerit -->
+            <article class="zigzag-row">
+                <div class="zigzag-content">
+                    <span class="moment-tag">2026 • PORTİMÃO (DUCATI)</span>
+                    <h3>10. ŞAMPİYONLUK & BÜYÜK DÖNÜŞ</h3>
+                    <p>Ducati Lenovo Team ile 102 puanlık farkı kapatarak Portekiz GP'de premier sınıftaki 8. dünya şampiyonluğunu ilan etti.</p>
+                </div>
+                <div class="zigzag-media">
+                    <video controls preload="metadata">
+                        <source src="marc2026.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <div style="text-align: center; margin: 40px 0 24px;">
+        <a href="motogp.html" class="back-link">← MotoGP Pilotlarına Dön</a>
+    </div>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="formula1.html">Formula 1</a>
+                <a href="motogp.html">MotoGP</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Motor seslerini kontrol eden basit döngü (aynı anda sadece biri çalar)
+        const revButtons = document.querySelectorAll('.rev-btn');
+
+        revButtons.forEach((btn) => {
+            const audio = document.getElementById(btn.dataset.audio);
+            const defaultText = btn.textContent;
+
+            btn.addEventListener('click', () => {
+                // Diğer çalan motor seslerini durdur
+                revButtons.forEach((otherBtn) => {
+                    if (otherBtn !== btn) {
+                        const otherAudio = document.getElementById(otherBtn.dataset.audio);
+                        otherAudio.pause();
+                        otherBtn.textContent = otherBtn.dataset.defaultText || otherBtn.textContent;
+                        otherBtn.classList.remove('playing');
+                    }
+                });
+
+                btn.dataset.defaultText = defaultText;
+
+                if (audio.paused) {
+                    audio.currentTime = 0;
+                    audio.play();
+                    btn.textContent = '⏸ SESİ DURDUR';
+                    btn.classList.add('playing');
+                } else {
+                    audio.pause();
+                    btn.textContent = defaultText;
+                    btn.classList.remove('playing');
+                }
+            });
+
+            audio.addEventListener('ended', () => {
+                btn.textContent = defaultText;
+                btn.classList.remove('playing');
+            });
+        });
+    </script>
+
+</body>
+</html>

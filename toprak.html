@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toprak Razgatlıoğlu • Motorsporları Biyografi Arşivi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Toprak Razgatlıoğlu'na özel CSS dosyası -->
+    <link rel="stylesheet" href="toprak.css">
+</head>
+<body>
+
+    <!-- Üst Navigasyon -->
+    <header class="navbar">
+        <a href="index.html" class="logo">THE<span>PADDOCK</span></a>
+        <nav aria-label="Ana Menü">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="formula1.html">Formula 1</a></li>
+                <li><a href="motogp.html" class="active">MotoGP</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+<!-- Giriş Bölümü -->
+    <section class="hero-section">
+        <video class="hero-bg-video" autoplay muted loop playsinline>
+            <source src="toprakanavideo.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="pilot-badge">3x WORLDSBK ŞAMPİYONU • #7</span>
+            <h1 class="pilot-hero-name">TOPRAK <span>RAZGATLIOĞLU</span></h1>
+            <p class="pilot-hero-sub">EL TURCO • MOTOGP'DE İLK TÜRK PİLOT</p>
+            <a href="#biyografi" class="scroll-btn">HİKAYEYİ KEŞFET ↓</a>
+        </div>
+    </section>
+   
+    <!-- Biyografi ve Motosiklet Bilgisi (Yan Yana Düzen) -->
+    <main id="biyografi" class="bio-container">
+        <article class="bio-card">
+            <h2>Alanya'dan MotoGP <span class="text-accent">Gridine</span></h2>
+            <p>
+                Kenan Sofuoğlu'nun mentorluğunda yetişen Toprak Razgatlıoğlu, Dünya Superbike Şampiyonası'nda (WorldSBK) sergilediği imkansız geç frenleme manevraları ve stoppie kutlamalarıyla dünyanın en sevilen motosiklet yıldızlarından biri oldu. 2021 yılında Yamaha ile ilk WorldSBK şampiyonluğunu kazanarak Türk motorsporları tarihine geçti.
+            </p>
+            
+            <p>Ardından 2024 ve 2025 sezonlarında BMW Motorrad ile üst üste iki kez daha WorldSBK Dünya Şampiyonu olan Toprak, 2026 yılında Prima Pramac Yamaha MotoGP Takımı ile #7 numara altında MotoGP'de tam zamanlı yarışan ilk Türk pilot unvanını aldı. MotoGP'de ilk sezonunda yamaha'nın en yavaş motor olması sebebiyle fazla puan alamamış ve sezonun çoğıunda en hızlı yamaha olarak kalmıştır</p>
+                
+            <p>10 ekim 2026'da gerçekleşen Endonezya GrandPrix'inde hafta sonunda Mandalika Pistinin 2.antrentman seasnında talihsiz bir şekilde pistin 13. virajında yüksek hızlı bir kaza geçirmiştir. Kaza sonrası sağ omzu çıktı amaçıktığı omzunu yerine geri takıp hem sıralama turlarını ve Sprint yarışını tamamlamış ama ana yarışı yarıda bırakak zorunda kalmıştır. Türkiye'ye kontrolo geldiktensonra durumun daha ağır olduğu kontollerden sonra kesinleşmiş ve tüm sezonu kapatmak zorunda kalmıştır. Milli sporcumuz hala iyileşme sürecindedir.</p>
+
+            
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">WorldSBK Şampiyonluğu</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">2026</span>
+                    <span class="stat-label">MotoGP Çıkışı</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">#7</span>
+                    <span class="stat-label">MotoGP Numarası</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Sağ Kutu: Motor Sesi Paneli -->
+        <aside class="engine-box">
+            <h3>Makinenin Kalbini Dinle</h3>
+            <p class="engine-spec">Yamaha YZR-M1 (Prima Pramac) • 1000cc MotoGP</p>
+
+            <audio id="engineAudio" preload="none" src="sesler/toprakyamaha.mp3"></audio>
+            <button id="revButton" class="rev-btn">🔊 YZR-M1 MOTORUNU ÇALIŞTIR</button>
+
+            <div class="engine-item" style="margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.08);">
+                <p class="engine-spec">BMW M 1000 RR (ROKiT BMW) • 999cc WorldSBK</p>
+                <audio id="bmwAudio" preload="none" src="sesler/toprakbmw.mp3"></audio>
+                <button id="bmwButton" class="rev-btn">🔊 M 1000 RR MOTORUNU ÇALIŞTIR</button>
+            </div>
+        </aside>
+    </main>
+    <script>
+        const audio = document.getElementById('engineAudio');
+        const btn = document.getElementById('revButton');
+        const defaultText = btn.textContent;
+
+        const bmwAudio = document.getElementById('bmwAudio');
+        const bmwBtn = document.getElementById('bmwButton');
+        const bmwDefaultText = bmwBtn.textContent;
+
+        btn.addEventListener('click', () => {
+            if (audio.paused) {
+                bmwAudio.pause();
+                bmwAudio.currentTime = 0;
+                bmwBtn.textContent = bmwDefaultText;
+                bmwBtn.classList.remove("playing");
+
+                audio.currentTime = 0;
+                audio.play();
+                btn.textContent = "⏸ SESİ DURDUR";
+                btn.classList.add("playing");
+            } else {
+                audio.pause();
+                btn.textContent = defaultText;
+                btn.classList.remove("playing");
+            }
+        });
+
+        audio.addEventListener('ended', () => {
+            btn.textContent = defaultText;
+            btn.classList.remove("playing");
+        });
+
+        bmwBtn.addEventListener('click', () => {
+            if (bmwAudio.paused) {
+                audio.pause();
+                audio.currentTime = 0;
+                btn.textContent = defaultText;
+                btn.classList.remove("playing");
+
+                bmwAudio.currentTime = 0;
+                bmwAudio.play();
+                bmwBtn.textContent = "⏸ SESİ DURDUR";
+                bmwBtn.classList.add("playing");
+            } else {
+                bmwAudio.pause();
+                bmwBtn.textContent = bmwDefaultText;
+                bmwBtn.classList.remove("playing");
+            }
+        });
+
+        bmwAudio.addEventListener('ended', () => {
+            bmwBtn.textContent = bmwDefaultText;
+            bmwBtn.classList.remove("playing");
+        });
+    </script>
+<!-- Unutulmaz Anlar (Zig-Zag Video Düzeni) -->
+<section class="section moments-section">
+    <div class="section-head">
+        <p class="section-kicker">Kariyer Dönüm Noktaları</p>
+        <h2 class="section-title">UNUTULMAZ ANLAR</h2>
+    </div>
+
+    <div class="zigzag-list">
+        <!-- 1. Şerit -->
+        <article class="zigzag-row">
+            <div class="zigzag-content">
+                <span class="moment-tag">2021 • MANDALIKA (WORLDSBK)</span>
+                <h3>İLK DÜNYA ŞAMPİYONLUĞU</h3>
+                <p>Yamaha ile Jonathan Rea'nın 6 yıllık serisine son vererek Türkiye'ye tarihindeki ilk WorldSBK Dünya Şampiyonluğunu getirdi.</p>
+            </div>
+            <div class="zigzag-media">
+                <video controls preload="metadata">
+                    <source src="topraksampiyonluk.mp4" type="video/mp4">
+                </video>
+            </div>
+        </article>
+
+        <!-- 2. Şerit (Ters Düzen) -->
+        <article class="zigzag-row zigzag-reverse">
+            <div class="zigzag-content">
+                <span class="moment-tag">2024 • BMW İLE ZİRVE</span>
+                <h3>ÜÇÜNCÜ TAÇ & REKOR SERİ</h3>
+                <p>Herkesin riskli gördüğü BMW hamlesiyle üst üste 13 yarış kazanarak WorldSBK rekoru kırdı ve 3. dünya şampiyonluğunu ilan etti.</p>
+            </div>
+            <div class="zigzag-media">
+                <video controls preload="metadata">
+                    <source src="toprak2024.mp4" type="video/mp4">
+                </video>
+            </div>
+        </article>
+
+        <!-- 3. Şerit -->
+        <article class="zigzag-row">
+    <div class="zigzag-content">
+        <span class="moment-tag">2026 • ENDONEZYA GP (MANDALIKA)</span>
+        <h3>PES ETMEYEN RUH: 13. VİRAJ</h3>
+        <p>
+            10 Ekim 2026'da Mandalika Pisti'nin 2. antrenman seansında 13. virajda yüksek hızlı bir kaza geçiren Toprak, çıkan sağ omzunu yerine taktırıp piste geri döndü. Sıralama turlarını ve Sprint yarışını tamamlayarak inanılmaz bir direnç gösterse de, ana yarışta ağrıları nedeniyle kenara gelmek zorunda kaldı ve yapılan kontrollerin ardından sezonu kapattı.
+        </p>
+    </div>
+    <div class="zigzag-media">
+        <video controls preload="metadata">
+            <source src="toprakkaza.mp4" type="video/mp4">
+        </video>
+    </div>
+</article>
+    </div>
+</section>
+    <div style="text-align: center; margin: 40px 0 24px;">
+        <a href="motogp.html" class="back-link">← MotoGP Pilotlarına Dön</a>
+    </div>
+
+<!-- Alt Bilgi -->
+<footer>
+    <div class="footer-inner">
+        <p>© 2026 Umut Taha Anbarcı • Web Tasarımının Temelleri Final Projesi</p>
+        <div class="footer-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="formula1.html">Formula 1</a>
+            <a href="motogp.html">MotoGP</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
+</body>
+</html>
+
