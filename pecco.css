@@ -671,3 +671,14 @@ footer {
         border-bottom-color: #e10600;
     }
 }
+
+
+/* Mobil Navbar Hizalama Düzeltmesi (Vettel ile Birebir) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        padding: 16px 6% !important;
+    }
+}
