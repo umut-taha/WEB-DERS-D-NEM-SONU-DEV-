@@ -459,3 +459,53 @@ footer {
     letter-spacing: inherit !important;
     color: #e10600 !important;
 }
+
+
+/* Mobil Hamburger Menü (Formula 1 ile Birebir) */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #f4f4f7;
+    font-size: 1.3rem;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(9, 9, 13, 0.98);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 16px 6%;
+        display: none;
+    }
+
+    .navbar nav.open {
+        display: block;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .navbar nav a {
+        display: inline-block;
+        padding-bottom: 4px;
+        border-bottom: 2px solid transparent;
+    }
+
+    .navbar nav a.active {
+        border-bottom-color: #e10600;
+    }
+}

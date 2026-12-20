@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PFSLW235"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Francesco "Pecco" Bagnaia • Motorsporları Biyografi Arşivi</title>
@@ -17,7 +23,8 @@
     <!-- Üst Navigasyon -->
     <header class="navbar">
         <a href="index.html" class="logo">THE <span>PADDOCK</span></a>
-        <nav aria-label="Ana Menü">
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">☰</button>
+        <nav id="mainNav" aria-label="Ana Menü">
             <ul>
                 <li><a href="index.html">Ana Sayfa</a></li>
                 <li><a href="formula1.html">Formula 1</a></li>
@@ -169,6 +176,16 @@
             btn.textContent = defaultText;
             btn.classList.remove("playing");
         });
+    </script>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        if (menuToggle && mainNav) {
+            menuToggle.addEventListener('click', () => {
+                mainNav.classList.toggle('open');
+            });
+        }
     </script>
 
 </body>
