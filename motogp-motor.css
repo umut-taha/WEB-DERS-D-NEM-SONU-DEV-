@@ -509,3 +509,61 @@ footer {
         border-bottom-color: #e10600;
     }
 }
+
+
+/* Mobil Uyumluluk Düzeltmesi */
+@media (max-width: 900px) {
+    .tech-container {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px;
+        margin: 40px auto;
+        padding: 0 20px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tech-card,
+    .side-box {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .stat-box {
+        padding: 8px 6px;
+    }
+
+    .stat-number {
+        font-size: 1.8rem;
+    }
+
+    .zigzag-row {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 24px;
+        padding: 36px 0;
+    }
+
+    .zigzag-row.zigzag-reverse .zigzag-media,
+    .zigzag-row.zigzag-reverse .zigzag-content {
+        order: unset !important;
+    }
+
+    .zigzag-content,
+    .zigzag-media {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .zigzag-media video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
