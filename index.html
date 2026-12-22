@@ -1,11 +1,16 @@
 ﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PFSLW235"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      window.addEventListener('load', function() {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PFSLW235';
+        document.head.appendChild(s);
+      });
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +19,8 @@
     <!-- Ortak Google Fonts Bağlantısı -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet"></noscript>
 
     <!-- Formula 1 & MotoGP ile birebir aynı tasarım -->
     <link rel="stylesheet" href="f1style.css">
@@ -91,7 +97,7 @@
             <!-- 01 • Formula 1 -->
             <article class="zigzag-row zigzag-reverse">
                 <div class="zigzag-media">
-                    <img src="fotograflar/verstappen.jpg" alt="Formula 1" loading="lazy">
+                    <img src="fotograflar/verstappen.jpg" alt="Formula 1" width="1920" height="1198" loading="lazy" decoding="async">
                 </div>
                 <div class="zigzag-content">
                     <span class="tech-tag">01 • 3 EFSANE PİLOT</span>
@@ -106,7 +112,7 @@
             <!-- 02 • MotoGP -->
             <article class="zigzag-row">
                 <div class="zigzag-media">
-                    <img src="fotograflar/marc.jpg" alt="MotoGP" loading="lazy">
+                    <img src="fotograflar/marc.jpg" alt="MotoGP" width="4634" height="2887" loading="lazy" decoding="async">
                 </div>
                 <div class="zigzag-content">
                     <span class="tech-tag">02 • 3 EFSANE PİLOT</span>
