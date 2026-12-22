@@ -1,25 +1,6 @@
 ﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      (function() {
-        var loaded = false;
-        function loadGTM() {
-          if (loaded) return;
-          loaded = true;
-          var s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PFSLW235';
-          document.head.appendChild(s);
-        }
-        ['scroll', 'mousemove', 'touchstart', 'click', 'keydown'].forEach(function(e) {
-          window.addEventListener(e, loadGTM, { once: true, passive: true });
-        });
-      })();
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="THE PADDOCK — Formula 1 ve MotoGP efsanelerinin kariyer hikayeleri, teknik anatomi incelemeleri ve ikonik motor sesleri.">
@@ -157,6 +138,72 @@
                 mainNav.classList.toggle('open');
             });
         }
+    </script>
+
+    <!-- Çerez Onay Kutusu (Cookie Banner) -->
+    <div id="cookieBanner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Çerez Tercihi" hidden>
+        <p class="cookie-text">Site deneyimini ve trafiği analiz etmek için Google Analytics kullanıyoruz. Anonim veri toplamayı kabul ediyor musunuz?</p>
+        <div class="cookie-actions">
+            <button type="button" id="cookieReject" class="cookie-btn cookie-reject">Reddet</button>
+            <button type="button" id="cookieAccept" class="cookie-btn cookie-accept">Kabul Et</button>
+        </div>
+    </div>
+
+    <style>
+        .cookie-banner{position:fixed;left:20px;right:20px;bottom:20px;max-width:720px;margin:0 auto;padding:16px 20px;background:rgba(14,15,20,.96);border:1px solid rgba(255,255,255,.14);border-left:3px solid #e10600;border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.55);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;gap:16px;z-index:2000;box-sizing:border-box}
+        .cookie-banner[hidden]{display:none}
+        .cookie-text{margin:0;color:#d8dce6;font-size:.85rem;line-height:1.5}
+        .cookie-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+        .cookie-btn{padding:9px 16px;border-radius:6px;font-family:inherit;font-size:.78rem;font-weight:700;letter-spacing:.5px;cursor:pointer;border:1px solid transparent;white-space:nowrap;transition:opacity .2s}
+        .cookie-btn:hover{opacity:.9}
+        .cookie-accept{background:#e10600;color:#fff}
+        .cookie-reject{background:transparent;color:#c8ccd4;border-color:rgba(255,255,255,.24)}
+        @media(max-width:640px){.cookie-banner{left:12px;right:12px;bottom:12px;flex-direction:column;align-items:stretch;padding:14px 16px;gap:12px}.cookie-actions{justify-content:flex-end}}
+    </style>
+
+    <script>
+        (function () {
+            var KEY = 'paddock_cookie_consent';
+            var banner = document.getElementById('cookieBanner');
+            var acceptBtn = document.getElementById('cookieAccept');
+            var rejectBtn = document.getElementById('cookieReject');
+            var loaded = false;
+
+            function loadAnalytics() {
+                if (loaded) return;
+                loaded = true;
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){window.dataLayer.push(arguments);}
+                window.gtag = gtag;
+                gtag('js', new Date());
+                var s = document.createElement('script');
+                s.async = true;
+                s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PFSLW235';
+                document.head.appendChild(s);
+            }
+
+            var choice = localStorage.getItem(KEY);
+            if (choice === 'accepted') {
+                loadAnalytics();
+            } else if (choice !== 'rejected' && banner) {
+                banner.hidden = false;
+            }
+
+            if (acceptBtn) {
+                acceptBtn.addEventListener('click', function () {
+                    localStorage.setItem(KEY, 'accepted');
+                    banner.hidden = true;
+                    loadAnalytics();
+                });
+            }
+
+            if (rejectBtn) {
+                rejectBtn.addEventListener('click', function () {
+                    localStorage.setItem(KEY, 'rejected');
+                    banner.hidden = true;
+                });
+            }
+        })();
     </script>
 
 </body>

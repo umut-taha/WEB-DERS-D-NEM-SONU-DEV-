@@ -589,3 +589,91 @@ footer {
     letter-spacing: inherit !important;
     color: #e10600 !important;
 }
+
+
+/* Çerez Onay Kutusu (Cookie Banner) */
+.cookie-banner {
+    position: fixed;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px 20px;
+    background: rgba(14, 15, 20, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-left: 3px solid #e10600;
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    z-index: 2000;
+    box-sizing: border-box;
+}
+
+.cookie-banner[hidden] {
+    display: none;
+}
+
+.cookie-text {
+    margin: 0;
+    color: #d8dce6;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.cookie-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.cookie-btn {
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.cookie-btn:hover {
+    opacity: 0.9;
+}
+
+.cookie-accept {
+    background: #e10600;
+    color: #ffffff;
+}
+
+.cookie-reject {
+    background: transparent;
+    color: #c8ccd4;
+    border-color: rgba(255, 255, 255, 0.24);
+}
+
+@media (max-width: 640px) {
+    .cookie-banner {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        flex-direction: column;
+        align-items: stretch;
+        text-align: left;
+        padding: 14px 16px;
+        gap: 12px;
+    }
+
+    .cookie-actions {
+        justify-content: flex-end;
+    }
+}

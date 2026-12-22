@@ -661,3 +661,44 @@ footer {
         overflow-x: hidden !important;
     }
 }
+
+
+/* Marc Márquez - Altın Rengi "THE GOAT" Giriş Animasyonu */
+.goat-title {
+    display: block;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: clamp(3.4rem, 10vw, 7.2rem);
+    letter-spacing: 6px;
+    line-height: 0.98;
+    color: #f5c542;
+    text-shadow: 0 0 28px rgba(245, 197, 66, 0.5);
+    margin-bottom: 12px;
+    opacity: 0;
+    animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+}
+
+.pilot-hero-name {
+    animation-delay: 1.0s !important;
+}
+
+.pilot-badge {
+    display: block;
+    width: fit-content;
+    margin: 8px auto 16px;
+    animation-delay: 1.35s !important;
+}
+
+.pilot-hero-sub {
+    animation-delay: 1.65s !important;
+}
+
+.scroll-btn {
+    animation-delay: 1.95s !important;
+}
+
+
+/* Hero Videosu Odak Konumu (Üstte kesilmeyi önler) */
+.hero-bg-video {
+    object-position: center 20%;
+}
